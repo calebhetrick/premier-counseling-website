@@ -7,8 +7,8 @@ The final site will be built in Wix; these pages are clickable previews for clie
 
 | Version | What it is | Link |
 |---|---|---|
-| Version 1 — Baseline + Referrals | October redesign with the requested Professional Referrals tab added | [Open](https://hetty-165.github.io/premier-counseling-website/previews/version-1.html) |
-| Version 2 — Enhanced | Version 1 plus Our Team, Therapy Services, Contact, a smarter referral form and an insurance checker | [Open](https://hetty-165.github.io/premier-counseling-website/previews/version-2.html) |
+| Version 1 — Baseline + Referrals | October redesign with the requested Professional Referrals tab added | [Open](https://calebhetrick.github.io/premier-counseling-website/previews/version-1.html) |
+| Version 2 — Enhanced | Version 1 plus Our Team, Therapy Services, Contact, a smarter referral form and an insurance checker | [Open](https://calebhetrick.github.io/premier-counseling-website/previews/version-2.html) |
 
 ## Notes
 
